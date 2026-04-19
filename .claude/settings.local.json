@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:space.bilibili.com)",
+      "Bash(claude mcp *)",
+      "WebFetch(domain:github.com)",
+      "Bash(npm i *)",
+      "Bash(agent-browser connect)",
+      "Bash(lsof -nP -iTCP:9222)",
+      "WebFetch(domain:skills.sh)"
+    ]
+  }
+}
